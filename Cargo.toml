@@ -2,7 +2,7 @@
 name = "SigmaOS-official-images"
 version = "0.1.0"
 edition = "2021"
-license = "Apache-2.0"
+license = "GPL-3.0-or-later"
 description = "SigmaOS official_images component"
 
 [lib]

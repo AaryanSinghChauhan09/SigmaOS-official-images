@@ -3,7 +3,7 @@ name = "SigmaOS-official-images"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS official-images component (Arch Linux inspired)"
+description = "SigmaOS official-images component (SigmaOS inspired)"
 upstream = ["https://github.com/archlinux/official-images"]
 
 [contract]

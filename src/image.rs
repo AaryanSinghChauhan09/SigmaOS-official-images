@@ -25,7 +25,7 @@ pub fn official_images() -> Vec<ArchImage> {
     vec![
         ArchImage {
             name: "archlinux".into(),
-            description: "Minimal Arch Linux base image".into(),
+            description: "Minimal SigmaOS base image".into(),
             variants: vec![ImageVariant {
                 tag: "latest".into(),
                 dockerfile_template: "FROM scratch\nCOPY rootfs.tar.zst /\n".into(),
@@ -33,7 +33,7 @@ pub fn official_images() -> Vec<ArchImage> {
         },
         ArchImage {
             name: "base-devel".into(),
-            description: "Arch Linux with base-devel toolchain".into(),
+            description: "SigmaOS with base-devel toolchain".into(),
             variants: vec![ImageVariant {
                 tag: "latest".into(),
                 dockerfile_template: "FROM {{base}}\nRUN pacman -Syu --noconfirm base-devel\n".into(),

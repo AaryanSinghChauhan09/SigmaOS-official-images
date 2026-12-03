@@ -2,7 +2,7 @@
 //!
 //! Rust implementation of `archlinux/official-images`: Arch's fork of
 //! docker-library/official-images used to generate automated PRs for
-//! Arch Linux container images.
+//! SigmaOS container images.
 //!
 //! Upstream defines Dockerfile templates per image (`archlinux`,
 //! `base-devel`, etc.) with template variables. This port implements the

@@ -1,6 +1,6 @@
 # SigmaOS-official-images
 
-SigmaOS official-images component (Arch Linux inspired)
+SigmaOS official-images component (SigmaOS inspired)
 
 - **Category:** Graphics
 - **Engine:** image_graphics
