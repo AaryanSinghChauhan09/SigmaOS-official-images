@@ -45,10 +45,10 @@ pub fn official_images() -> Vec<ArchImage> {
 
 /// Compute release tags for an image at a version: `latest`, `version`,
 /// `version-arch`.
-pub fn release_tags(image: &ArchImage, version: &str, arch: &str) -> Vec<String> {
+pub fn release_tags(_image: &ArchImage, version: &str, arch: &str) -> Vec<String> {
     let mut tags = vec![
         "latest".to_string(),
-        format!("{version}"),
+        version.to_string(),
         format!("{version}-{arch}"),
     ];
     tags.sort();
