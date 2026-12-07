@@ -4,7 +4,10 @@ use official_images::{official_images, release_tags, render_template, TemplateCo
 
 #[test]
 fn test_render_base_devel_template() {
-    let ctx = TemplateContext { base: "archlinux".into(), ..Default::default() };
+    let ctx = TemplateContext {
+        base: "archlinux".into(),
+        ..Default::default()
+    };
     let images = official_images();
     let bd = images.iter().find(|i| i.name == "base-devel").unwrap();
     let out = render_template(&bd.variants[0].dockerfile_template, &ctx).unwrap();

@@ -48,9 +48,7 @@ pub fn render_template(template: &str, ctx: &TemplateContext) -> Result<String, 
         let var = var.trim_start_matches('-').trim_end_matches('-').trim();
         match ctx.get(var) {
             Some(v) => out.push_str(v),
-            None => {
-                return Err(ImageError::Template(format!("unknown variable `{var}`")))
-            }
+            None => return Err(ImageError::Template(format!("unknown variable `{var}`"))),
         }
         rest = &after[end + 2..];
     }

@@ -36,7 +36,8 @@ pub fn official_images() -> Vec<ArchImage> {
             description: "SigmaOS with base-devel toolchain".into(),
             variants: vec![ImageVariant {
                 tag: "latest".into(),
-                dockerfile_template: "FROM {{base}}\nRUN pacman -Syu --noconfirm base-devel\n".into(),
+                dockerfile_template: "FROM {{base}}\nRUN pacman -Syu --noconfirm base-devel\n"
+                    .into(),
             }],
         },
     ]

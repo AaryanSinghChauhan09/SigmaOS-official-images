@@ -17,5 +17,5 @@ pub mod image;
 pub mod template;
 
 pub use error::ImageError;
-pub use image::{ArchImage, ImageVariant, official_images, release_tags};
-pub use template::{TemplateContext, render_template};
+pub use image::{official_images, release_tags, ArchImage, ImageVariant};
+pub use template::{render_template, TemplateContext};
