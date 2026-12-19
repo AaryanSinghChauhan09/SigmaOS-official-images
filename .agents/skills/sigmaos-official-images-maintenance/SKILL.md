@@ -1,6 +1,6 @@
 ---
 name: sigmaos-official-images-maintenance
-description: Maintain SigmaOS-official-images (system): SigmaOS official-images component (SigmaOS inspired)
+description: "Maintain SigmaOS-official-images (system): SigmaOS official-images component (SigmaOS inspired)"
 ---
 
 # SigmaOS-official-images Maintenance & Parity Skill
