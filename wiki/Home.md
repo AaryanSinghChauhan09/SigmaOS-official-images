@@ -1,6 +1,6 @@
 # SigmaOS-official-images
 
-SigmaOS official-images component (SigmaOS inspired)
+Error types for the official-images component.
 
 ## Overview
 
