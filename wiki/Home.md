@@ -4,7 +4,7 @@ Error types for the official-images component.
 
 ## Overview
 
-`SigmaOS-official-images` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-official-images` — Rust implementation of `archlinux/official-images`: Arch's fork of. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
