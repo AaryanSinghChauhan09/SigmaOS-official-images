@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS official-images component (SigmaOS inspired)
+- **Description:** Rust implementation of `archlinux/official-images`: Arch's fork of
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-official-images` · Version `0.1.0` · Kind `image_graphics` · Category `Graphics`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
