@@ -4,7 +4,7 @@ SigmaOS official-images component (SigmaOS inspired)
 
 ## Component contract
 
-- **Provides:** image-template, dockerfile-render, release-tags
+- **Provides:** `image-template`, `dockerfile-render`, `release-tags`
 - **Maturity:** Implemented
 - **Language:** rust
 
