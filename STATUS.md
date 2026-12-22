@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Rust implementation of `archlinux/official-images`: Arch's fork of
+- **Description:** Arch official-images port — official container image definitions and release tag plan
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-official-images` · Version `0.1.0` · Kind `image_graphics` · Category `Graphics`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

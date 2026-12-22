@@ -1,6 +1,6 @@
 # SigmaOS-official-images
 
-- **Description:** Error types for the official-images component
+- **Description:** Arch official-images port — official container image definitions and release tag plan
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 5 source file(s), ~227 non-empty LOC
 - **Tests:** `tests/` present

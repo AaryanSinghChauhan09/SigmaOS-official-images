@@ -3,7 +3,7 @@ name = "SigmaOS-official-images"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS official_images component"
+description = "Arch official-images port — official container image definitions and release tag plan"
 
 [lib]
 name = "official_images"

@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-official-images
-- **Description:** Rust implementation of `archlinux/official-images`: Arch's fork of
+- **Description:** Arch official-images port — official container image definitions and release tag plan
 - **Implementation:** Rust — 6 source file(s), ~257 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
